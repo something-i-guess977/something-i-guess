@@ -7,7 +7,7 @@
 <body>
   <h1 id="status">Connecting to backend...</h1>
   <script>
-    fetch('https://onrender.com')
+    fetch('https://something-i-guess.onrender.com')
       .then(res => res.json())
       .then(data => {
         document.getElementById('status').textContent = data.message;
